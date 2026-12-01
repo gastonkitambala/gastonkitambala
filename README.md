@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Gaston I. Kitambala
-- 👀 I’m interested in Embedded Systems and Artificial Intelligence
+- 👀 I’m interested in Software Engineering, IoT and Artificial Intelligence
 - 🌱 I’m currently learning Machine Learning, Embedded C
 - 💞️ I’m looking to collaborate on interesting projects
 - 📫 How to reach me gastonkitambala@gmail.com
